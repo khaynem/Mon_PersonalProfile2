@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catherine Mon | Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">My Personal Profile</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    
+    <main id="home">
+        <div class="profile-container">
+            <div class="profile-left">
+                <img src="image/cath_picture.jpg" alt="Profile Picture" id="profile-pic">
+            </div>
+            <div class="profile-right">
+                <section>
+                    <div class="greeting" id="greeting"></div>
+                    <h1>Catherine I. Mon</h1>
+                    <div class="profile-details">
+                        <span class="profile-age">20 years old</span>
+                        <span class="profile-block">BSIT 3A</span>
+                    </div>
+                    <p>
+                        I am a IT student at Gordon College and an aspiring graphic designer. 
+                        I enjoy creating visuals and exploring how design and technology can connect people.
+                        Outside of school, I love reading, movies, and music, which inspire much of my creativity
+                    </p>
+                </section>
+                <section>
+                    <h2>Connect with me</h2>
+                    <ul>
+                        <li><a href="https://www.facebook.com/cthrnmn" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com/cthrnmn_" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="https://github.com/khaynem" target="_blank" title="GitHub"><i class="fab fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/catherinemon" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href="https://trello.com/u/catherine_mon/boards" target="_blank" title="Trello"><i class="fab fa-trello"></i></a></li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out to me!</p>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="name-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error-message" id="message-error"></span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+                <div class="success-message" id="success-message"></div>
+            </form>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
